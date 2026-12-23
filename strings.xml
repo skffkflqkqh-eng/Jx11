@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">JX-11 Mapper</string>
+    <string name="jx11_service_desc">JX-11 블루투스 버튼과 휠 스크롤 속도를 앱별로 변환합니다.</string>
+</resources>
